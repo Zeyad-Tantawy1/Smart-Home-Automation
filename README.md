@@ -86,4 +86,4 @@ Mini-Project-3/
 
 ## 👨‍💻 Author
 
-**Zeyad Tantawy** · [LinkedIn](https://www.linkedin.com/in/zeyad-tantawy-6a5859314/) · [GitHub](https://github.com/Zeyad-Tantawy1)
+**Zeyad Tantawy** · [LinkedIn](https://www.linkedin.com/in/zeyad-tantawy/) · [GitHub](https://github.com/Zeyad-Tantawy1)
